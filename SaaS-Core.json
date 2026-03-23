@@ -1,0 +1,105 @@
+{
+  "name": "SaaS Core",
+  "description": "Clean modern SaaS-style UI with soft dark panels and minimal accents",
+  "version": "1.0",
+  "authors": [
+    {
+      "name": "ryba707",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "CHAT_BACKGROUND": ["#151821"],
+    "BACKGROUND_PRIMARY": ["#151821"],
+    "BACKGROUND_SECONDARY": ["#0F1115"],
+    "BACKGROUND_SECONDARY_ALT": ["#0F1115"],
+    "BACKGROUND_TERTIARY": ["#0C0E12"],
+    "BACKGROUND_ACCENT": ["#4F8CFF"],
+    "BACKGROUND_FLOATING": ["#1C2130"],
+    "BACKGROUND_NESTED_FLOATING": ["#12161F"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#0F1115"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#0C0E12"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#ffffff12"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#ffffff14"],
+    "BACKGROUND_MODIFIER_HOVER": ["#ffffff0f"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#ffffff1a"],
+
+    "HEADER_PRIMARY": ["#FFFFFF"],
+    "HEADER_SECONDARY": ["#9CA3AF"],
+
+    "TEXT_PRIMARY": ["#E5E7EB"],
+    "TEXT_SECONDARY": ["#9CA3AF"],
+    "TEXT_MUTED": ["#6B7280"],
+    "TEXT_NORMAL": ["#E5E7EB"],
+    "TEXT_LINK": ["#4F8CFF"],
+
+    "CHANNELS_DEFAULT": ["#9CA3AF"],
+    "CHANNEL_ICON": ["#6B7280"],
+    "REDESIGN_CHANNEL_NAME_TEXT": ["#E5E7EB"],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": ["#9CA3AF"],
+
+    "CHANNELTEXTAREA_BACKGROUND": ["#1C2130"],
+
+    "CARD_PRIMARY_BG": ["#1C2130"],
+    "CARD_SECONDARY_BG": ["#151821"],
+
+    "EMBED_BACKGROUND": ["#1C2130"],
+
+    "MENTION_BACKGROUND": ["rgba(79, 140, 255, 0.15)"],
+    "MENTION_FOREGROUND": ["#4F8CFF"],
+    "MESSAGE_MENTIONED_BACKGROUND_DEFAULT": ["rgba(79, 140, 255, 0.15)"],
+    "BACKGROUND_MENTIONED_HOVER": ["rgba(79, 140, 255, 0.2)"],
+
+    "INTERACTIVE_NORMAL": ["#9CA3AF"],
+    "INTERACTIVE_HOVER": ["#E5E7EB"],
+    "INTERACTIVE_ACTIVE": ["#4F8CFF"],
+    "INTERACTIVE_MUTED": ["#6B7280"],
+
+    "BORDER_FAINT": ["#ffffff08"],
+    "BORDER_SUBTLE": ["#ffffff12"],
+    "BORDER_STRONG": ["#ffffff1f"],
+
+    "SCROLLBAR_AUTO_THUMB": ["#ffffff14"],
+    "SCROLLBAR_AUTO_TRACK": ["transparent"],
+    "SCROLLBAR_THIN_THUMB": ["#ffffff14"],
+    "SCROLLBAR_THIN_TRACK": ["transparent"],
+
+    "STATUS_ONLINE": ["#4F8CFF"],
+    "STATUS_IDLE": ["#9CA3AF"],
+    "STATUS_DND": ["#7F1D1D"],
+    "STATUS_OFFLINE": ["#6B7280"]
+  },
+
+  "rawColors": {
+    "BRAND_500": "#4F8CFF",
+    "BRAND_530": "#4F8CFF",
+    "BRAND_560": "#4F8CFF",
+    "BRAND_600": "#4F8CFF",
+    "BRAND_630": "#4F8CFF",
+
+    "PRIMARY_600": "#0F1115",
+    "PRIMARY_630": "#0F1115",
+    "PRIMARY_660": "#0F1115",
+    "PRIMARY_700": "#0C0E12",
+
+    "WHITE_500": "#E5E7EB",
+    "WHITE_630": "#9CA3AF",
+
+    "BLACK_500": "#000000b3"
+  },
+
+  "fonts": {},
+
+  "plus": {
+    "version": 0,
+    "mentionLineColor": "#4F8CFF",
+    "icons": {
+      "StatusOnline": "#4F8CFF",
+      "StatusIdle": "#9CA3AF",
+      "StatusDND": "#7F1D1D",
+      "StatusOffline": "#6B7280"
+    }
+  },
+
+  "spec": 2
+}
